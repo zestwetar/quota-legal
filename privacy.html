@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111522">
+  <meta name="description" content="Privacy Policy for Quota, a Discord application operated by 8msd.">
+  <title>Privacy Policy — Quota</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Quota Legal home"><span class="brand-mark">Q</span><span>Quota<span class="brand-muted"> / Legal</span></span></a>
+    <nav aria-label="Legal pages"><a class="active" href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  </header>
+  <main class="document">
+    <div class="eyebrow"><span class="status-dot"></span> QUOTA · DISCORD APPLICATION</div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective and last updated: December 13, 2026</p>
+    <p class="intro">This policy explains what information the Quota Discord application processes, why it is used, where it may be shared, and how to request deletion.</p>
+
+    <article>
+      <h2>1. Operator and scope</h2>
+      <p>Quota is operated by <strong>8msd</strong> (“we,” “us,” or “the operator”). This policy covers the Quota Discord application and its bot features.</p>
+
+      <h2>2. Information processed</h2>
+      <p>Depending on the features you use and the permissions granted to Quota, the bot may process:</p>
+      <ul>
+        <li>Discord user IDs, usernames, display names, server IDs, channel IDs, and relevant permission information;</li>
+        <li>commands, command options, prompts, replies, and conversation context;</li>
+        <li>channel messages and author names when someone requests a channel summary (the bot fetches up to 1,000 recent messages and sends a selected transcript of up to 20,000 characters for summarization);</li>
+        <li>images attached for AI image understanding and prompts submitted for image generation;</li>
+        <li>audio files uploaded for music playback, playlist names, and related playback settings;</li>
+        <li>settings and identifiers used for allowlists, ignored users or servers, language and personality preferences, and access control; and</li>
+        <li>technical logs such as timestamps, command names, rate-limit events, and error details.</li>
+      </ul>
+      <p>Voice listening and voice conversation are disabled in the current source. A voice connection may be used to play music. Quota does not ask for Discord passwords, user authentication tokens, or payment-card details.</p>
+
+      <h2>3. How information is used</h2>
+      <p>Information is used to respond to commands, maintain conversation context and settings, manage access and rate limits, play requested music, generate or understand images, summarize messages when requested, troubleshoot errors, and secure the service.</p>
+      <p>Text prompts and relevant saved conversation context are sent to the Groq API for AI responses. Images submitted for understanding may also be sent to Groq. If web research is enabled, a request may use Groq’s browser-search feature. Image-generation prompts are sent through Hugging Face Inference Providers; provider routing is configured as automatic, so the underlying inference provider may vary.</p>
+
+      <h2>4. Storage and retention</h2>
+      <p>Conversation memory is stored as JSON files on the machine or server running the bot. Each user-and-server conversation (or direct-message conversation) is limited to 200,000 characters. The current source retains up to 500 sessions and has no time-based automatic expiry. Older sessions may be removed when the session limit is exceeded. Use <code>/forget</code> to remove the current conversation’s stored memory.</p>
+      <p>Configuration and preference files may store user or server IDs, allowlists, ignored IDs, language and personality preferences, and feature settings until changed or removed. Playlist metadata and uploaded audio are stored on the bot host until a track is removed or the playlist is cleared. The source limits a playlist to 100 tracks and an uploaded track to 25 MB. Logs are written to a local file; the current source does not automatically expire logs on a schedule. Removing Quota from a server does not automatically delete data already stored on the bot host.</p>
+
+      <h2>5. Service providers and sharing</h2>
+      <p>Discord processes data to provide Discord and its APIs. Groq processes prompts, relevant conversation context, submitted images, and requested summary transcripts to generate AI responses. Groq’s documentation says inference inputs and outputs are not retained by default, but may be logged for reliability or abuse investigations for up to 30 days; Groq account data-control settings may affect retention. See <a href="https://console.groq.com/docs/your-data" target="_blank" rel="noopener noreferrer">Groq’s data-retention documentation</a>.</p>
+      <p>Hugging Face says it does not store routed request bodies or responses, but may retain debugging logs for up to 30 days. The underlying provider selected for image generation may have its own data practices. See <a href="https://huggingface.co/docs/inference-providers/security" target="_blank" rel="noopener noreferrer">Hugging Face’s inference privacy notes</a> and <a href="https://huggingface.co/docs/inference-providers/main/en/providers" target="_blank" rel="noopener noreferrer">provider information</a>. The hosting provider for the machine/server running Quota may also process data needed to provide hosting; its privacy policy applies to its services.</p>
+      <p>We do not sell Discord API data or use it for advertising. Information may be disclosed if required by law or when reasonably needed to address a security incident or abuse.</p>
+
+      <h2>6. Your choices and deletion requests</h2>
+      <p>You can stop using Quota or ask a server administrator to remove it. Use <code>/forget</code> to delete the current conversation memory. For other bot-side records, questions, or deletion requests, contact <strong>8msd</strong> through the <a href="https://discord.gg/kKqq5mWQus" target="_blank" rel="noopener noreferrer">Quota support server</a>. Include the relevant Discord user ID and, where applicable, the server ID and feature. Do not send passwords, tokens, or other authentication secrets. Some information may need to be retained for security or legal reasons.</p>
+
+      <h2>7. Security and changes</h2>
+      <p>The operator uses reasonable safeguards for information under their control, but no online service can guarantee absolute security. This policy may be updated when Quota’s features or data handling changes. The date above identifies the current version.</p>
+
+      <h2>8. Contact</h2>
+      <p>For privacy questions and data requests, contact <strong>8msd</strong> through the <a href="https://discord.gg/kKqq5mWQus" target="_blank" rel="noopener noreferrer">Quota support server</a>.</p>
+    </article>
+  </main>
+  <footer class="site-footer"><span>Quota · Operated by 8msd</span><a href="terms.html">Terms of Service</a></footer>
+</body>
+</html>
