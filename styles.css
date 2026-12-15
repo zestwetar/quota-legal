@@ -8,8 +8,8 @@
   --muted: #9a9aa5;
   --soft: #c9c9d1;
   --line: rgba(255, 255, 255, .09);
-  --glow: #7c8cff;
-  --glow2: #3fe0c0;
+  --glow: #ffffff;
+  --glow2: #d4d4dc;
   --px: 0; --py: 0;
   font-family: 'Inter', system-ui, sans-serif;
 }
@@ -23,20 +23,11 @@ a:hover { color: var(--glow2); }
 
 /* background effects */
 .bg-fx { position: fixed; inset: 0; z-index: -1; background: #000; overflow: hidden; pointer-events: none; }
-.grid {
-  position: absolute; inset: -2px; opacity: .55;
-  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
-  background-size: 64px 64px;
-  -webkit-mask-image: radial-gradient(ellipse 70% 55% at 50% 30%, #000 20%, transparent 75%);
-  mask-image: radial-gradient(ellipse 70% 55% at 50% 30%, #000 20%, transparent 75%);
-  animation: gridmove 24s linear infinite;
-}
 .orb { position: absolute; border-radius: 50%; filter: blur(90px); will-change: transform; }
-.o1 { width: 46vw; height: 46vw; left: -8vw; top: -18vw; background: rgba(124, 140, 255, .32); animation: float1 18s ease-in-out infinite; }
-.o2 { width: 38vw; height: 38vw; right: -10vw; top: 6vw; background: rgba(63, 224, 192, .2); animation: float2 22s ease-in-out infinite; }
-.o3 { width: 40vw; height: 24vw; left: 30vw; bottom: -16vw; background: rgba(160, 90, 255, .2); animation: float1 26s ease-in-out infinite reverse; }
+.o1 { width: 46vw; height: 46vw; left: -8vw; top: -18vw; background: rgba(255, 255, 255, .16); animation: float1 18s ease-in-out infinite; }
+.o2 { width: 38vw; height: 38vw; right: -10vw; top: 6vw; background: rgba(255, 255, 255, .09); animation: float2 22s ease-in-out infinite; }
+.o3 { width: 40vw; height: 24vw; left: 30vw; bottom: -16vw; background: rgba(255, 255, 255, .08); animation: float1 26s ease-in-out infinite reverse; }
 .o1, .o2, .o3 { translate: calc(var(--px) * 40px) calc(var(--py) * 40px); transition: translate .6s ease-out; }
-@keyframes gridmove { to { background-position: 64px 64px, 64px 64px; } }
 @keyframes float1 { 50% { transform: translate(6vw, 5vw) scale(1.12); } }
 @keyframes float2 { 50% { transform: translate(-7vw, 6vw) scale(.9); } }
 
@@ -82,7 +73,7 @@ h1, h2, h3, .card-title { font-family: 'Sora', system-ui, sans-serif; }
   animation: rise 1s .1s cubic-bezier(.2, .8, .2, 1) both;
 }
 .landing h1 span {
-  background: linear-gradient(100deg, #7c8cff, #3fe0c0, #c58bff, #7c8cff); background-size: 250% 100%;
+  background: linear-gradient(100deg, #7d7d8a, #ffffff, #c4c4cc, #7d7d8a); background-size: 250% 100%;
   -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 7s linear infinite;
 }
 @keyframes shimmer { to { background-position: 250% 0; } }
@@ -96,7 +87,7 @@ h1, h2, h3, .card-title { font-family: 'Sora', system-ui, sans-serif; }
 }
 .policy-card::before {
   content: ""; position: absolute; inset: 0; z-index: -1; opacity: 0; transition: opacity .3s;
-  background: radial-gradient(360px circle at var(--mx) var(--my), rgba(124, 140, 255, .22), transparent 65%);
+  background: radial-gradient(360px circle at var(--mx) var(--my), rgba(255, 255, 255, .09), transparent 65%);
 }
 .policy-card::after {
   content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; padding: 1px; opacity: 0; transition: opacity .3s;
@@ -104,10 +95,10 @@ h1, h2, h3, .card-title { font-family: 'Sora', system-ui, sans-serif; }
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
 }
-.policy-card:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -20px rgba(124, 140, 255, .28); }
+.policy-card:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -20px rgba(255, 255, 255, .12); }
 .policy-card:hover::before, .policy-card:hover::after { opacity: 1; }
 .card-icon { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 14px; background: rgba(255, 255, 255, .05); color: #fff; font-size: 22px; line-height: 1; transition: transform .4s, background .3s; }
-.policy-card:hover .card-icon { transform: rotate(-8deg) scale(1.08); background: rgba(124, 140, 255, .2); }
+.policy-card:hover .card-icon { transform: rotate(-8deg) scale(1.08); background: rgba(255, 255, 255, .14); }
 .card-title { margin-top: 28px; color: #fff; font-size: 21px; font-weight: 700; letter-spacing: -.02em; }
 .card-description { margin-top: 10px; color: var(--muted); font-size: 14.5px; line-height: 1.65; }
 .card-link { margin-top: auto; padding-top: 22px; color: #fff; font-size: 13.5px; font-weight: 600; }
@@ -124,7 +115,7 @@ h1, h2, h3, .card-title { font-family: 'Sora', system-ui, sans-serif; }
 .updated { margin: 0; color: var(--muted); font-size: 13px; animation: rise 1s .2s cubic-bezier(.2, .8, .2, 1) both; }
 .intro {
   position: relative; margin: 32px 0 46px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
-  background: linear-gradient(135deg, rgba(124, 140, 255, .12), rgba(63, 224, 192, .05)); color: var(--soft); font-size: 16px; line-height: 1.75;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .015)); color: var(--soft); font-size: 16px; line-height: 1.75;
   animation: rise 1s .3s cubic-bezier(.2, .8, .2, 1) both;
 }
 .intro::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(var(--glow), var(--glow2)); }
@@ -136,7 +127,7 @@ article ul { margin: 10px 0 18px; padding-left: 23px; }
 article li { padding: 3px 0 3px 3px; }
 article li::marker { color: var(--glow2); }
 article strong { color: #fff; }
-article a { color: #fff; text-decoration-color: rgba(124, 140, 255, .7); transition: color .2s, text-decoration-color .2s; }
+article a { color: #fff; text-decoration-color: rgba(255, 255, 255, .45); transition: color .2s, text-decoration-color .2s; }
 article a:hover { color: var(--glow2); text-decoration-color: var(--glow2); }
 article code { padding: 2px 7px; border: 1px solid var(--line); border-radius: 7px; background: rgba(255, 255, 255, .06); color: #fff; font-size: .9em; }
 .reveal { opacity: 0; transform: translateY(22px); filter: blur(6px); transition: opacity .8s cubic-bezier(.2, .8, .2, 1), transform .8s cubic-bezier(.2, .8, .2, 1), filter .8s; }
